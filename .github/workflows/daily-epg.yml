@@ -2,9 +2,8 @@ name: Daily EPG Update
 
 on:
   schedule:
-    # 每天00:40 13:00 更新  UTC 16:40 = 北京时间 00:40
-    - cron: 40 16 * * *
-    - cron: 00 05 * * *
+    # 每天02:10   UTC 16:40 = 北京时间 02:10
+    - cron: 10 18 * * *
 
   workflow_dispatch:
 
