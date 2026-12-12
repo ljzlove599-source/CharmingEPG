@@ -33,7 +33,7 @@ jobs:
 
       - name: Run EPG update (all platforms)
         env:
-          EPG_ENABLE_CN: "true"
+          EPG_ENABLE_CN: "false"
           EPG_ENABLE_TVB: "true"
           EPG_ENABLE_NOWTV: "true"
           EPG_ENABLE_HAMI: "true"
@@ -49,9 +49,9 @@ jobs:
           EPG_ENABLE_CATCHPLAY: "true"
           EPG_ENABLE_SKYGONZ: "true"
           EPG_ENABLE_TELUS: "true"
-          EPG_ENABLE_BEIN: "true"
-          EPG_ENABLE_SLING: "true"
-          EPG_ENABLE_SLING_SPORTS: "true"
+          EPG_ENABLE_BEIN: "false"
+          EPG_ENABLE_SLING: "false"
+          EPG_ENABLE_SLING_SPORTS: "false"
           TZ: Asia/Shanghai
           EPG_TIMEZONE: Asia/Shanghai
           LOG_LEVEL: INFO
