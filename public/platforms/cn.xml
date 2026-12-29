@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="erw" generator-info-url="https://vip.erw.cc" source-info-name="国内EPG需赞助获取，详情查看 https://erw.cc/post-104.html 非赞助用户请移步到 https://github.com/kuke31/xmlgz">
 <channel id="1">
 <display-name lang="zh">CCTV1</display-name>
@@ -12033,7 +12034,7 @@
 <title lang="zh">主角848</title>
 </programme>
 <programme start="20261026213650 +0800" stop="20261026220130 +0800" channel="19">
-<title lang="zh">青蘋之末4</title>
+<title lang="zh">青苹之末4</title>
 </programme>
 <programme start="20261026220130 +0800" stop="20261026222610 +0800" channel="19">
 <title lang="zh">丹青绘千年5</title>
@@ -12069,7 +12070,7 @@
 <title lang="zh">远方的家</title>
 </programme>
 <programme start="20261027080205 +0800" stop="20261027082645 +0800" channel="19">
-<title lang="zh">青蘋之末4</title>
+<title lang="zh">青苹之末4</title>
 </programme>
 <programme start="20261027082645 +0800" stop="20261027085125 +0800" channel="19">
 <title lang="zh">丹青绘千年5</title>
@@ -12114,7 +12115,7 @@
 <title lang="zh">生命树2740</title>
 </programme>
 <programme start="20261027153535 +0800" stop="20261027160015 +0800" channel="19">
-<title lang="zh">青蘋之末4</title>
+<title lang="zh">青苹之末4</title>
 </programme>
 <programme start="20261027160015 +0800" stop="20261027162455 +0800" channel="19">
 <title lang="zh">丹青绘千年5</title>
@@ -12156,7 +12157,7 @@
 <title lang="zh">主角1048</title>
 </programme>
 <programme start="20261027213615 +0800" stop="20261027220055 +0800" channel="19">
-<title lang="zh">青蘋之末5</title>
+<title lang="zh">青苹之末5</title>
 </programme>
 <programme start="20261027220055 +0800" stop="20261027233055 +0800" channel="19">
 <title lang="zh">和美声耀群星演唱会</title>
@@ -12189,7 +12190,7 @@
 <title lang="zh">远方的家</title>
 </programme>
 <programme start="20261028080205 +0800" stop="20261028082645 +0800" channel="19">
-<title lang="zh">青蘋之末5</title>
+<title lang="zh">青苹之末5</title>
 </programme>
 <programme start="20261028082645 +0800" stop="20261028085125 +0800" channel="19">
 <title lang="zh">丹青绘千年6</title>
@@ -12231,7 +12232,7 @@
 <title lang="zh">生命树2940</title>
 </programme>
 <programme start="20261028153500 +0800" stop="20261028155940 +0800" channel="19">
-<title lang="zh">青蘋之末5</title>
+<title lang="zh">青苹之末5</title>
 </programme>
 <programme start="20261028155940 +0800" stop="20261028172940 +0800" channel="19">
 <title lang="zh">和美声耀群星演唱会</title>
@@ -89341,7 +89342,7 @@
 <title lang="zh">上甘岭14</title>
 </programme>
 <programme start="20261027094500 +0800" stop="20261027100200 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261027100200 +0800" stop="20261027104400 +0800" channel="104">
 <title lang="zh">特战荣耀1</title>
@@ -89356,7 +89357,7 @@
 <title lang="zh">特战荣耀3</title>
 </programme>
 <programme start="20261027120200 +0800" stop="20261027121700 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261027121700 +0800" stop="20261027124100 +0800" channel="104">
 <title lang="zh">经典纪录午间版</title>
@@ -89371,7 +89372,7 @@
 <title lang="zh">特战荣耀5</title>
 </programme>
 <programme start="20261027135700 +0800" stop="20261027141500 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261027141500 +0800" stop="20261027143700 +0800" channel="104">
 <title lang="zh">特战荣耀6</title>
@@ -89386,7 +89387,7 @@
 <title lang="zh">特战荣耀8</title>
 </programme>
 <programme start="20261027153500 +0800" stop="20261027155200 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261027155200 +0800" stop="20261027163200 +0800" channel="104">
 <title lang="zh">特战荣耀9</title>
@@ -89398,7 +89399,7 @@
 <title lang="zh">特战荣耀10</title>
 </programme>
 <programme start="20261027170800 +0800" stop="20261027172300 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261027172300 +0800" stop="20261027174500 +0800" channel="104">
 <title lang="zh">特战荣耀11</title>
@@ -89410,7 +89411,7 @@
 <title lang="zh">特战荣耀12</title>
 </programme>
 <programme start="20261027182000 +0800" stop="20261027183600 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261027183600 +0800" stop="20261027185800 +0800" channel="104">
 <title lang="zh">特战荣耀13</title>
@@ -89437,7 +89438,7 @@
 <title lang="zh">上甘岭18</title>
 </programme>
 <programme start="20261027214700 +0800" stop="20261027220500 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261027220500 +0800" stop="20261027222800 +0800" channel="104">
 <title lang="zh">经典纪录2深夜版</title>
@@ -89467,7 +89468,7 @@
 <title lang="zh">上甘岭18</title>
 </programme>
 <programme start="20261028093800 +0800" stop="20261028095600 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261028095600 +0800" stop="20261028103700 +0800" channel="104">
 <title lang="zh">特战荣耀14</title>
@@ -89482,7 +89483,7 @@
 <title lang="zh">特战荣耀16</title>
 </programme>
 <programme start="20261028115500 +0800" stop="20261028121100 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261028121100 +0800" stop="20261028123400 +0800" channel="104">
 <title lang="zh">经典纪录午间版</title>
@@ -89497,7 +89498,7 @@
 <title lang="zh">特战荣耀18</title>
 </programme>
 <programme start="20261028135000 +0800" stop="20261028140800 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261028140800 +0800" stop="20261028143000 +0800" channel="104">
 <title lang="zh">特战荣耀19</title>
@@ -89512,7 +89513,7 @@
 <title lang="zh">特战荣耀21</title>
 </programme>
 <programme start="20261028152800 +0800" stop="20261028154500 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261028154500 +0800" stop="20261028162400 +0800" channel="104">
 <title lang="zh">特战荣耀22</title>
@@ -89524,7 +89525,7 @@
 <title lang="zh">特战荣耀23</title>
 </programme>
 <programme start="20261028170000 +0800" stop="20261028171500 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261028171500 +0800" stop="20261028173700 +0800" channel="104">
 <title lang="zh">特战荣耀24</title>
@@ -89536,7 +89537,7 @@
 <title lang="zh">特战荣耀25</title>
 </programme>
 <programme start="20261028181300 +0800" stop="20261028183500 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261028183500 +0800" stop="20261028190000 +0800" channel="104">
 <title lang="zh">特战荣耀26</title>
@@ -89563,7 +89564,7 @@
 <title lang="zh">上甘岭22</title>
 </programme>
 <programme start="20261028214600 +0800" stop="20261028220400 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261028220400 +0800" stop="20261028222700 +0800" channel="104">
 <title lang="zh">经典纪录2深夜版</title>
@@ -89593,7 +89594,7 @@
 <title lang="zh">上甘岭22</title>
 </programme>
 <programme start="20261029094300 +0800" stop="20261029100000 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261029100000 +0800" stop="20261029104200 +0800" channel="104">
 <title lang="zh">特战荣耀27</title>
@@ -89608,7 +89609,7 @@
 <title lang="zh">特战荣耀29</title>
 </programme>
 <programme start="20261029120000 +0800" stop="20261029121600 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261029121600 +0800" stop="20261029124000 +0800" channel="104">
 <title lang="zh">经典纪录午间版</title>
@@ -89623,7 +89624,7 @@
 <title lang="zh">特战荣耀31</title>
 </programme>
 <programme start="20261029135500 +0800" stop="20261029141300 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261029141300 +0800" stop="20261029143600 +0800" channel="104">
 <title lang="zh">特战荣耀32</title>
@@ -89638,7 +89639,7 @@
 <title lang="zh">特战荣耀34</title>
 </programme>
 <programme start="20261029153400 +0800" stop="20261029155100 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261029155100 +0800" stop="20261029163200 +0800" channel="104">
 <title lang="zh">特战荣耀35</title>
@@ -89650,7 +89651,7 @@
 <title lang="zh">特战荣耀36</title>
 </programme>
 <programme start="20261029170700 +0800" stop="20261029172300 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261029172300 +0800" stop="20261029174400 +0800" channel="104">
 <title lang="zh">特战荣耀37</title>
@@ -89662,7 +89663,7 @@
 <title lang="zh">特战荣耀38</title>
 </programme>
 <programme start="20261029182000 +0800" stop="20261029183500 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261029183500 +0800" stop="20261029185900 +0800" channel="104">
 <title lang="zh">特战荣耀39</title>
@@ -89689,7 +89690,7 @@
 <title lang="zh">上甘岭26</title>
 </programme>
 <programme start="20261029213900 +0800" stop="20261029215800 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261029215800 +0800" stop="20261029221400 +0800" channel="104">
 <title lang="zh">红岩文化连线深夜版</title>
@@ -89719,7 +89720,7 @@
 <title lang="zh">上甘岭26</title>
 </programme>
 <programme start="20261030094100 +0800" stop="20261030095800 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261030095800 +0800" stop="20261030104000 +0800" channel="104">
 <title lang="zh">特战荣耀40</title>
@@ -89734,7 +89735,7 @@
 <title lang="zh">特战荣耀42</title>
 </programme>
 <programme start="20261030115900 +0800" stop="20261030121400 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261030121400 +0800" stop="20261030123800 +0800" channel="104">
 <title lang="zh">经典纪录午间版</title>
@@ -89749,7 +89750,7 @@
 <title lang="zh">特战荣耀44</title>
 </programme>
 <programme start="20261030135400 +0800" stop="20261030141300 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261030141300 +0800" stop="20261030143600 +0800" channel="104">
 <title lang="zh">特战荣耀45</title>
@@ -89764,7 +89765,7 @@
 <title lang="zh">特战荣耀47</title>
 </programme>
 <programme start="20261030153500 +0800" stop="20261030155200 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261030155200 +0800" stop="20261030163200 +0800" channel="104">
 <title lang="zh">特战荣耀48</title>
@@ -89776,7 +89777,7 @@
 <title lang="zh">特战荣耀49</title>
 </programme>
 <programme start="20261030170800 +0800" stop="20261030172300 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261030172300 +0800" stop="20261030174500 +0800" channel="104">
 <title lang="zh">特战荣耀50</title>
@@ -89788,7 +89789,7 @@
 <title lang="zh">特战荣耀51</title>
 </programme>
 <programme start="20261030182000 +0800" stop="20261030183600 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261030183600 +0800" stop="20261030185900 +0800" channel="104">
 <title lang="zh">特战荣耀52</title>
@@ -89815,7 +89816,7 @@
 <title lang="zh">上甘岭30</title>
 </programme>
 <programme start="20261030214900 +0800" stop="20261030220900 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261030220900 +0800" stop="20261030223400 +0800" channel="104">
 <title lang="zh">红岩大讲堂深夜版</title>
@@ -89968,7 +89969,7 @@
 <title lang="zh">上甘岭34</title>
 </programme>
 <programme start="20261101094800 +0800" stop="20261101100500 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261101100500 +0800" stop="20261101104700 +0800" channel="104">
 <title lang="zh">特战荣耀62</title>
@@ -89983,7 +89984,7 @@
 <title lang="zh">特战荣耀64</title>
 </programme>
 <programme start="20261101120400 +0800" stop="20261101121900 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261101121900 +0800" stop="20261101125500 +0800" channel="104">
 <title lang="zh">红岩故事汇午间版</title>
@@ -89998,7 +89999,7 @@
 <title lang="zh">追风行动2</title>
 </programme>
 <programme start="20261101141100 +0800" stop="20261101142900 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261101142900 +0800" stop="20261101145200 +0800" channel="104">
 <title lang="zh">追风行动3</title>
@@ -90013,7 +90014,7 @@
 <title lang="zh">追风行动5</title>
 </programme>
 <programme start="20261101154900 +0800" stop="20261101160600 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261101160600 +0800" stop="20261101164600 +0800" channel="104">
 <title lang="zh">追风行动6</title>
@@ -90025,7 +90026,7 @@
 <title lang="zh">追风行动7</title>
 </programme>
 <programme start="20261101172200 +0800" stop="20261101173700 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261101173700 +0800" stop="20261101175800 +0800" channel="104">
 <title lang="zh">追风行动8</title>
@@ -90037,7 +90038,7 @@
 <title lang="zh">追风行动9</title>
 </programme>
 <programme start="20261101183400 +0800" stop="20261101185000 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261101185000 +0800" stop="20261101191300 +0800" channel="104">
 <title lang="zh">追风行动10</title>
@@ -90064,7 +90065,7 @@
 <title lang="zh">上甘岭38</title>
 </programme>
 <programme start="20261101215500 +0800" stop="20261101221400 +0800" channel="104">
-<title lang="zh">乾洌堂医用远红外磁疗贴</title>
+<title lang="zh">干洌堂医用远红外磁疗贴</title>
 </programme>
 <programme start="20261101221400 +0800" stop="20261101222400 +0800" channel="104">
 <title lang="zh">科普话强国深夜版</title>
@@ -260149,7 +260150,7 @@
 <title lang="zh">职场健康课</title>
 </programme>
 <programme start="20261027103345 +0800" stop="20261027104030 +0800" channel="356">
-<title lang="zh">古为今用养生有方西兰薹</title>
+<title lang="zh">古为今用养生有方西兰苔</title>
 </programme>
 <programme start="20261027104030 +0800" stop="20261027112030 +0800" channel="356">
 <title lang="zh">健康之路</title>
@@ -260623,7 +260624,7 @@
 <title lang="zh">职场健康课</title>
 </programme>
 <programme start="20261030193822 +0800" stop="20261030194507 +0800" channel="356">
-<title lang="zh">古为今用养生有方西兰薹</title>
+<title lang="zh">古为今用养生有方西兰苔</title>
 </programme>
 <programme start="20261030194522 +0800" stop="20261030202522 +0800" channel="356">
 <title lang="zh">健康之路</title>
@@ -284083,7 +284084,7 @@
 <title lang="zh">健身动起来</title>
 </programme>
 <programme start="20261030214745 +0800" stop="20261030215430 +0800" channel="379">
-<title lang="zh">古为今用养生有方西兰薹</title>
+<title lang="zh">古为今用养生有方西兰苔</title>
 </programme>
 <programme start="20261030215430 +0800" stop="20261030220000 +0800" channel="379">
 <title lang="zh">电视指南频道包装</title>
@@ -284146,7 +284147,7 @@
 <title lang="zh">健身动起来</title>
 </programme>
 <programme start="20261031014745 +0800" stop="20261031015430 +0800" channel="379">
-<title lang="zh">古为今用养生有方西兰薹</title>
+<title lang="zh">古为今用养生有方西兰苔</title>
 </programme>
 <programme start="20261031015430 +0800" stop="20261031020000 +0800" channel="379">
 <title lang="zh">电视指南频道包装</title>
@@ -284209,7 +284210,7 @@
 <title lang="zh">健身动起来</title>
 </programme>
 <programme start="20261031054745 +0800" stop="20261031055430 +0800" channel="379">
-<title lang="zh">古为今用养生有方西兰薹</title>
+<title lang="zh">古为今用养生有方西兰苔</title>
 </programme>
 <programme start="20261031055430 +0800" stop="20261031060000 +0800" channel="379">
 <title lang="zh">电视指南频道包装</title>
@@ -284272,7 +284273,7 @@
 <title lang="zh">健身动起来</title>
 </programme>
 <programme start="20261031094745 +0800" stop="20261031095430 +0800" channel="379">
-<title lang="zh">古为今用养生有方西兰薹</title>
+<title lang="zh">古为今用养生有方西兰苔</title>
 </programme>
 <programme start="20261031095430 +0800" stop="20261031100000 +0800" channel="379">
 <title lang="zh">电视指南频道包装</title>
@@ -284335,7 +284336,7 @@
 <title lang="zh">健身动起来</title>
 </programme>
 <programme start="20261031134745 +0800" stop="20261031135430 +0800" channel="379">
-<title lang="zh">古为今用养生有方西兰薹</title>
+<title lang="zh">古为今用养生有方西兰苔</title>
 </programme>
 <programme start="20261031135430 +0800" stop="20261031140000 +0800" channel="379">
 <title lang="zh">电视指南频道包装</title>
@@ -284398,7 +284399,7 @@
 <title lang="zh">健身动起来</title>
 </programme>
 <programme start="20261031174745 +0800" stop="20261031175430 +0800" channel="379">
-<title lang="zh">古为今用养生有方西兰薹</title>
+<title lang="zh">古为今用养生有方西兰苔</title>
 </programme>
 <programme start="20261031175430 +0800" stop="20261031180000 +0800" channel="379">
 <title lang="zh">电视指南频道包装</title>
@@ -314158,7 +314159,7 @@
 <title lang="zh">精彩呈现</title>
 </programme>
 <programme start="20261027015100 +0800" stop="20261027023200 +0800" channel="422">
-<title lang="zh">2024亚洲乒乓球锦标赛梁靖崑黄彦诚</title>
+<title lang="zh">2024亚洲乒乓球锦标赛梁靖昆黄彦诚</title>
 </programme>
 <programme start="20261027023200 +0800" stop="20261027031400 +0800" channel="422">
 <title lang="zh">2024亚洲乒乓球锦标赛林诗栋林昀儒</title>
@@ -314203,7 +314204,7 @@
 <title lang="zh">2024欧预赛C组第3轮北马其顿乌克兰</title>
 </programme>
 <programme start="20261027164900 +0800" stop="20261027173000 +0800" channel="422">
-<title lang="zh">2024亚洲乒乓球锦标赛梁靖崑黄彦诚</title>
+<title lang="zh">2024亚洲乒乓球锦标赛梁靖昆黄彦诚</title>
 </programme>
 <programme start="20261027173000 +0800" stop="20261027181100 +0800" channel="422">
 <title lang="zh">2024亚洲乒乓球锦标赛林诗栋林昀儒</title>
@@ -314251,7 +314252,7 @@
 <title lang="zh">2024欧预赛C组第3轮北马其顿乌克兰</title>
 </programme>
 <programme start="20261028095800 +0800" stop="20261028103900 +0800" channel="422">
-<title lang="zh">2024亚洲乒乓球锦标赛梁靖崑黄彦诚</title>
+<title lang="zh">2024亚洲乒乓球锦标赛梁靖昆黄彦诚</title>
 </programme>
 <programme start="20261028103900 +0800" stop="20261028112100 +0800" channel="422">
 <title lang="zh">2024亚洲乒乓球锦标赛林诗栋林昀儒</title>
@@ -353708,95 +353709,95 @@
 </programme>
 <programme start="20261101000000 +0800" stop="20261101010000 +0800" channel="478">
 <title lang="zh">东森夜线新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101010000 +0800" stop="20261101020000 +0800" channel="478">
 <title lang="zh">东森夜线新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101020000 +0800" stop="20261101030000 +0800" channel="478">
 <title lang="zh">东森夜线新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101030000 +0800" stop="20261101040000 +0800" channel="478">
 <title lang="zh">东森夜线新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101040000 +0800" stop="20261101050000 +0800" channel="478">
 <title lang="zh">东森世界日报</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101050000 +0800" stop="20261101060000 +0800" channel="478">
 <title lang="zh">东森世界日报</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101060000 +0800" stop="20261101090000 +0800" channel="478">
 <title lang="zh">Hello台湾</title>
-<desc lang="zh">為觀眾播報最新、最即時的晨間新聞</desc>
+<desc lang="zh">为观众播报最新、最即时的晨间新闻</desc>
 </programme>
 <programme start="20261101090000 +0800" stop="20261101100000 +0800" channel="478">
 <title lang="zh">东森新闻</title>
-<desc lang="zh">帶給觀眾全亞洲最即時的社會、政治與財經資訊。</desc>
+<desc lang="zh">带给观众全亚洲最即时的社会、政治与财经资讯。</desc>
 </programme>
 <programme start="20261101100000 +0800" stop="20261101110000 +0800" channel="478">
 <title lang="zh">东森午安新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101110000 +0800" stop="20261101120000 +0800" channel="478">
 <title lang="zh">东森午安新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101120000 +0800" stop="20261101130000 +0800" channel="478">
 <title lang="zh">东森午安新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101130000 +0800" stop="20261101140000 +0800" channel="478">
 <title lang="zh">东森午安新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101140000 +0800" stop="20261101150000 +0800" channel="478">
 <title lang="zh">东森午安新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101150000 +0800" stop="20261101153000 +0800" channel="478">
 <title lang="zh">海峡拚经济</title>
-<desc lang="zh">針對兩岸經濟發展議題進行討論，每集皆有探討的主題，深入探討大陸對台灣可能造成的經濟效應以及影響</desc>
+<desc lang="zh">针对两岸经济发展议题进行讨论，每集皆有探讨的主题，深入探讨大陆对台湾可能造成的经济效应以及影响</desc>
 </programme>
 <programme start="20261101153000 +0800" stop="20261101160000 +0800" channel="478">
 <title lang="zh">东森大社会</title>
-<desc lang="zh">介紹台灣社會重大案件與名人佚事的始末</desc>
+<desc lang="zh">介绍台湾社会重大案件与名人佚事的始末</desc>
 </programme>
 <programme start="20261101160000 +0800" stop="20261101170000 +0800" channel="478">
 <title lang="zh">东森晚间新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101170000 +0800" stop="20261101180000 +0800" channel="478">
 <title lang="zh">东森晚间新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101180000 +0800" stop="20261101190000 +0800" channel="478">
 <title lang="zh">东森晚间新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101190000 +0800" stop="20261101200000 +0800" channel="478">
 <title lang="zh">东森晚间新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101200000 +0800" stop="20261101210000 +0800" channel="478">
 <title lang="zh">东森世界日报</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101210000 +0800" stop="20261101220000 +0800" channel="478">
 <title lang="zh">东森世界日报</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <programme start="20261101220000 +0800" stop="20261101230000 +0800" channel="478">
 <title lang="zh">全球GPT</title>
-<desc lang="zh">東森新聞 隨時跟進，內容涵蓋最新模型推出、隱私安全事件、市場佔有率變化及各項政策調整。</desc>
+<desc lang="zh">东森新闻 随时跟进，内容涵盖最新模型推出、隐私安全事件、市场占有率变化及各项政策调整。</desc>
 </programme>
 <programme start="20261101230000 +0800" stop="20261101235959 +0800" channel="478">
 <title lang="zh">东森夜线新闻</title>
-<desc lang="zh">以公正客觀的角度，為全國觀眾播報最新、最準確的新聞。</desc>
+<desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
 </programme>
 <channel id="479">
 <display-name lang="zh">中视</display-name>
