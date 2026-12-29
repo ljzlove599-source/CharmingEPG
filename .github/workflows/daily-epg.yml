@@ -119,6 +119,124 @@ jobs:
           ls -lh public/ || true
           ls -lh public/platforms/ || true
 
+      # 繁 -> 简：频道名称(display-name)、节目标题/副标题/描述(title/sub-title/desc)
+      # 优先使用 OpenCC(t2s)，不可用时回退到根目录 t2s.json
+      # 如需连词组/台湾用语一并转成大陆用法，可把 OpenCC("t2s") 改为 OpenCC("tw2sp")
+      # 注意：channel / programme 的 id 属性保持不变，避免破坏播放器/EPG 客户端的频道绑定
+      - name: Convert to Simplified Chinese (繁→简)
+        run: |
+          python -m pip install -q opencc-python-reimplemented || echo "⚠️ OpenCC 安装失败，将回退到 t2s.json"
+          python - << 'EOF'
+          import json
+          import sys
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          CHANNEL_TAGS = ("display-name",)
+          PROGRAMME_TAGS = ("title", "sub-title", "desc")
+
+
+          def load_t2s_json(path: Path):
+              """兼容 {繁:简} 字典、"繁简" 字符串列表、[繁, 简] 二维数组等常见格式。"""
+              raw = json.loads(path.read_text(encoding="utf-8"))
+              pairs = {}
+              if isinstance(raw, dict):
+                  iterable = list(raw.items())
+              elif isinstance(raw, list):
+                  iterable = []
+                  for item in raw:
+                      if isinstance(item, (list, tuple)) and len(item) == 2:
+                          iterable.append((item[0], item[1]))
+                      elif isinstance(item, str) and len(item) == 2:
+                          iterable.append((item[0], item[1]))
+              else:
+                  iterable = []
+              for k, v in iterable:
+                  if isinstance(k, str) and isinstance(v, str) and k and v and k != v:
+                      pairs[k] = v
+              return pairs
+
+
+          def build_converter():
+              try:
+                  from opencc import OpenCC
+
+                  return OpenCC("t2s").convert, "OpenCC(t2s)"
+              except Exception as exc:
+                  print(f"⚠️ OpenCC 不可用（{exc}），回退到 t2s.json")
+
+              for candidate in (Path("t2s.json"), Path("data/t2s.json")):
+                  if not candidate.is_file():
+                      continue
+                  table = load_t2s_json(candidate)
+                  if not table:
+                      print(f"⚠️ {candidate} 中没有可用的对照表")
+                      continue
+                  if all(len(k) == 1 for k in table):
+                      mapping = {ord(k): v for k, v in table.items()}
+                      return (lambda s: s.translate(mapping)), f"{candidate}（{len(table)} 字）"
+                  keys = sorted(table, key=len, reverse=True)
+
+                  def _convert(text, keys=keys, table=table):
+                      for k in keys:
+                          if k in text:
+                              text = text.replace(k, table[k])
+                      return text
+
+                  return _convert, f"{candidate}（{len(table)} 条）"
+              return None, None
+
+
+          def convert_element(el, convert):
+              if el.text and el.text.strip():
+                  new_text = convert(el.text)
+                  if new_text != el.text:
+                      el.text = new_text
+                      return 1
+              return 0
+
+
+          def convert_file(path: Path, convert):
+              tree = ET.parse(path)
+              root = tree.getroot()
+              changed = 0
+              for ch in root.iter("channel"):
+                  for tag in CHANNEL_TAGS:
+                      for el in ch.findall(tag):
+                          changed += convert_element(el, convert)
+              for prog in root.iter("programme"):
+                  for tag in PROGRAMME_TAGS:
+                      for el in prog.findall(tag):
+                          changed += convert_element(el, convert)
+              if changed:
+                  tree.write(path, encoding="utf-8", xml_declaration=True)
+              return changed
+
+
+          convert, source = build_converter()
+          if convert is None:
+              sys.exit("❌ 未找到转换器：请安装 opencc-python-reimplemented 或在仓库根目录提供 t2s.json")
+
+          print(f"🔤 使用 {source} 进行繁→简转换")
+
+          public = Path("public")
+          files = []
+          if (public / "all.xml").is_file():
+              files.append(public / "all.xml")
+          files.extend(sorted((public / "platforms").glob("*.xml")))
+
+          if not files:
+              sys.exit("❌ public/ 下没有找到任何 XML 文件")
+
+          total = 0
+          for f in files:
+              n = convert_file(f, convert)
+              total += n
+              print(f"✅ {f}: {n} 个字段已转为简体")
+
+          print(f"🎉 完成：{len(files)} 个文件，共 {total} 个字段转为简体")
+          EOF
+
       - name: Compat channel ids (凤凰*台 双向兼容)
         run: |
           python - << 'EOF'
